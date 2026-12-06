@@ -6,11 +6,86 @@
   <title>E-BK MTs Negeri 3 Kab. Gorontalo</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    .madrasah-bg-canvas {
+      background-color: #f4f8f6;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(16, 185, 129, 0.14) 0, transparent 34%),
+        radial-gradient(circle at 88% 15%, rgba(245, 158, 11, 0.13) 0, transparent 32%),
+        radial-gradient(circle at 75% 82%, rgba(5, 150, 105, 0.12) 0, transparent 38%);
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+<body class="madrasah-bg-canvas text-slate-800 min-h-screen flex flex-col relative overflow-x-hidden">
+
+  <!-- LATAR BELAKANG TERINTEGRASI: GEDUNG MADRASAH, SISWA & ANTI-BULLYING -->
+  <div aria-hidden="true" class="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none">
+    <svg class="w-full h-full opacity-[0.17]" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="islamicGrid" width="96" height="96" patternUnits="userSpaceOnUse">
+          <path d="M48 8L88 48L48 88L8 48Z" stroke="#065f46" stroke-width="1" fill="none"/>
+          <circle cx="48" cy="48" r="14" stroke="#d97706" stroke-width="0.9" fill="none"/>
+        </pattern>
+      </defs>
+      <rect width="1440" height="900" fill="url(#islamicGrid)" opacity="0.45"/>
+
+      <!-- Siluet Gedung Utama MTs Negeri 3 -->
+      <g transform="translate(120, 390)">
+        <rect x="260" y="90" width="680" height="270" rx="8" fill="#047857" fill-opacity="0.22" stroke="#065f46" stroke-width="2"/>
+        <rect x="60" y="135" width="200" height="225" rx="6" fill="#059669" fill-opacity="0.16" stroke="#065f46" stroke-width="2"/>
+        <rect x="940" y="135" width="200" height="225" rx="6" fill="#059669" fill-opacity="0.16" stroke="#065f46" stroke-width="2"/>
+        <path d="M510 90C510 38 690 38 690 90Z" fill="#065f46" fill-opacity="0.28"/>
+        <line x1="600" y1="18" x2="600" y2="48" stroke="#d97706" stroke-width="3"/>
+        <circle cx="600" cy="14" r="5" fill="#d97706"/>
+        <path d="M545 360V245C545 212 655 212 655 245V360Z" fill="#064e3b" fill-opacity="0.22"/>
+        <rect x="310" y="130" width="44" height="36" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+        <rect x="372" y="130" width="44" height="36" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+        <rect x="434" y="130" width="44" height="36" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+        <rect x="722" y="130" width="44" height="36" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+        <rect x="784" y="130" width="44" height="36" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+        <rect x="846" y="130" width="44" height="36" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+        <rect x="430" y="96" width="340" height="24" rx="5" fill="#064e3b" fill-opacity="0.35"/>
+        <text x="600" y="112" text-anchor="middle" fill="#064e3b" font-size="11" font-weight="bold" letter-spacing="1.2">MTs NEGERI 3 KAB. GORONTALO</text>
+      </g>
+
+      <!-- Spanduk Kampanye Anti-Bullying & Persaudaraan -->
+      <g transform="translate(145, 165)">
+        <rect x="0" y="0" width="290" height="72" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#059669" stroke-width="1.5"/>
+        <text x="145" y="30" text-anchor="middle" fill="#065f46" font-size="14" font-weight="bold">STOP BULLYING &amp; PERUNDUNGAN</text>
+        <text x="145" y="52" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">MADRASAH RAMAH, SALING MENGHARGAI</text>
+      </g>
+
+      <g transform="translate(1005, 165)">
+        <rect x="0" y="0" width="290" height="72" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#d97706" stroke-width="1.5"/>
+        <text x="145" y="30" text-anchor="middle" fill="#065f46" font-size="14" font-weight="bold">RUANG AMAN BERBAGI CERITA</text>
+        <text x="145" y="52" text-anchor="middle" fill="#047857" font-size="11" font-weight="600">BERADAB • PEDULI • BERSAUDARA</text>
+      </g>
+
+      <!-- Ilustrasi Siswa Berdiskusi & Saling Mendukung -->
+      <g transform="translate(210, 625)" stroke="#064e3b" stroke-width="2" fill="#059669" fill-opacity="0.24">
+        <circle cx="40" cy="24" r="14"/>
+        <path d="M18 78C18 54 62 54 62 78Z"/>
+        <circle cx="95" cy="28" r="14"/>
+        <path d="M73 78C73 56 117 56 117 78Z"/>
+        <circle cx="150" cy="24" r="14"/>
+        <path d="M128 78C128 54 172 54 172 78Z"/>
+      </g>
+
+      <g transform="translate(1010, 625)" stroke="#064e3b" stroke-width="2" fill="#d97706" fill-opacity="0.22">
+        <circle cx="40" cy="24" r="14"/>
+        <path d="M18 78C18 54 62 54 62 78Z"/>
+        <circle cx="95" cy="28" r="14"/>
+        <path d="M73 78C73 56 117 56 117 78Z"/>
+        <circle cx="150" cy="24" r="14"/>
+        <path d="M128 78C128 54 172 54 172 78Z"/>
+      </g>
+    </svg>
+
+    <div class="absolute inset-0 bg-gradient-to-b from-white/55 via-slate-50/50 to-emerald-50/65"></div>
+  </div>
 
   <!-- HEADER -->
-  <header class="bg-emerald-800 text-white shadow-md sticky top-0 z-30">
+  <header class="relative z-10 bg-emerald-800 text-white shadow-md sticky top-0">
     <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
         <div class="w-11 h-11 rounded-xl bg-emerald-700 border border-emerald-500 flex items-center justify-center text-xl shadow-inner">
@@ -28,7 +103,7 @@
         </div>
         <button
           id="toggleRoleBtn"
-          onclick="toggleRole()"
+          onclick="handleRoleButtonClick()"
           class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-semibold text-xs sm:text-sm px-3.5 py-2 rounded-lg shadow transition flex items-center gap-2 cursor-pointer"
         >
           <i class="fa-solid fa-user-shield"></i>
@@ -39,35 +114,80 @@
   </header>
 
   <!-- STATUS BANNER -->
-  <div id="statusBanner" class="hidden max-w-6xl w-full mx-auto px-4 pt-3">
+  <div id="statusBanner" class="relative z-10 hidden max-w-6xl w-full mx-auto px-4 pt-3">
     <div id="statusBox" class="p-3 rounded-xl text-sm font-medium flex items-center justify-between gap-2 border">
       <span id="statusText"></span>
-      <button onclick="hideStatus()" class="text-xs opacity-70 hover:opacity-100"><i class="fa-solid fa-xmark"></i></button>
+      <button onclick="hideStatus()" class="text-xs opacity-70 hover:opacity-100 cursor-pointer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </div>
+
+  <!-- MODAL PIN GURU BK -->
+  <div id="pinModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center">
+            <i class="fa-solid fa-lock"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-800">Akses Mode Guru BK</h3>
+            <p class="text-xs text-slate-500">Masukkan PIN keamanan pembimbing</p>
+          </div>
+        </div>
+        <button onclick="closePinModal()" class="text-slate-400 hover:text-slate-700 cursor-pointer">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <form onsubmit="verifyBKPin(event)" class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">PIN Guru BK</label>
+          <input
+            type="password"
+            id="pinInput"
+            required
+            placeholder="Masukkan PIN..."
+            class="w-full rounded-xl border-slate-300 border px-3.5 py-2.5 text-sm font-mono tracking-widest focus:ring-2 focus:ring-emerald-500 outline-none"
+          />
+          <p class="text-[11px] text-slate-400 mt-1">PIN awal: <span class="font-mono">1976</span> (dapat diubah setelah masuk).</p>
+        </div>
+        <div class="flex justify-end gap-2 pt-1">
+          <button type="button" onclick="closePinModal()" class="px-4 py-2 rounded-xl text-xs font-semibold border border-slate-200 text-slate-600 hover:bg-slate-50 cursor-pointer">
+            Batal
+          </button>
+          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-700 hover:bg-emerald-800 text-white cursor-pointer">
+            Masuk Dashboard
+          </button>
+        </div>
+      </form>
     </div>
   </div>
 
   <!-- MAIN CONTENT -->
-  <main class="max-w-6xl w-full mx-auto px-4 py-6 flex-1 space-y-8">
+  <main class="relative z-10 max-w-6xl w-full mx-auto px-4 py-6 flex-1 space-y-8">
 
-    <!-- ==================== TAMPILAN SISWA ==================== -->
+    <!-- ==================== TAMPILAN PUBLIK (SISWA & GURU) ==================== -->
     <section id="studentView" class="space-y-8">
 
-      <!-- Navigasi Tab Siswa -->
+      <!-- Navigasi Tab -->
       <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
         <button onclick="switchStudentTab('curhat')" id="tab-curhat" class="student-tab bg-emerald-700 text-white px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer">
           <i class="fa-solid fa-comment-dots"></i> Ruang Curhat Rahasia
         </button>
-        <button onclick="switchStudentTab('token')" id="tab-token" class="student-tab bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer">
+        <button onclick="switchStudentTab('token')" id="tab-token" class="student-tab bg-white/90 hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer">
           <i class="fa-solid fa-key"></i> Cek Balasan Token
         </button>
-        <button onclick="switchStudentTab('layanan')" id="tab-layanan" class="student-tab bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer">
+        <button onclick="switchStudentTab('opini')" id="tab-opini" class="student-tab bg-white/90 hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer">
+          <i class="fa-solid fa-lightbulb"></i> Ruang Opini Siswa &amp; Guru
+        </button>
+        <button onclick="switchStudentTab('layanan')" id="tab-layanan" class="student-tab bg-white/90 hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer">
           <i class="fa-solid fa-layer-group"></i> 4 Layanan Utama BK
         </button>
       </div>
 
       <!-- TAB 1: RUANG CURHAT RAHASIA -->
       <div id="panel-curhat" class="student-panel grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div class="lg:col-span-2 bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+        <div class="lg:col-span-2 bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-6">
           <div class="mb-5">
             <span class="inline-block text-xs font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-full mb-2">
               Privat &amp; Aman
@@ -126,17 +246,17 @@
             <div id="identityFields" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Lengkap</label>
-                <input type="text" id="namaInput" placeholder="Masukkan nama Anda" class="w-full rounded-xl border-slate-300 border px-3 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500 outline-none" />
+                <input type="text" id="namaInput" placeholder="Masukkan nama Anda" class="w-full rounded-xl border-slate-300 border px-3 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500 outline-none bg-white" />
               </div>
               <div>
                 <label class="block text-xs font-semibold text-slate-700 mb-1">NISN (Opsional)</label>
-                <input type="text" id="nisnInput" placeholder="Contoh: 0123456789" class="w-full rounded-xl border-slate-300 border px-3 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500 outline-none" />
+                <input type="text" id="nisnInput" placeholder="Contoh: 0123456789" class="w-full rounded-xl border-slate-300 border px-3 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500 outline-none bg-white" />
               </div>
             </div>
 
             <div>
               <label class="block text-xs font-semibold text-slate-700 mb-1">Isi Curhatan / Konsultasi <span class="text-red-500">*</span></label>
-              <textarea id="curhatanInput" rows="5" required placeholder="Tuliskan apa yang sedang kamu rasakan atau butuhkan bantuan dari Guru BK..." class="w-full rounded-xl border-slate-300 border px-3 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500 outline-none"></textarea>
+              <textarea id="curhatanInput" rows="5" required placeholder="Tuliskan apa yang sedang kamu rasakan atau butuhkan bantuan dari Guru BK..." class="w-full rounded-xl border-slate-300 border px-3 py-2.5 text-sm focus:ring-2 focus:ring-emerald-500 outline-none bg-white"></textarea>
             </div>
 
             <button type="submit" id="submitCurhatBtn" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-3 rounded-xl shadow transition flex items-center justify-center gap-2 cursor-pointer">
@@ -160,7 +280,7 @@
 
         <!-- Panduan Samping -->
         <div class="space-y-4">
-          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-5">
             <h3 class="font-bold text-slate-800 mb-2 flex items-center gap-2">
               <i class="fa-solid fa-shield-halved text-emerald-600"></i> Komitmen Kerahasiaan
             </h3>
@@ -178,12 +298,12 @@
       </div>
 
       <!-- TAB 2: CEK BALASAN TOKEN -->
-      <div id="panel-token" class="student-panel hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-6 max-w-2xl">
+      <div id="panel-token" class="student-panel hidden bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-6 max-w-2xl">
         <h2 class="text-xl font-bold text-slate-800 mb-1">Cek Balasan Guru BK</h2>
         <p class="text-sm text-slate-500 mb-4">Masukkan Kode Token Rahasia yang Anda dapatkan saat mengirim curhatan.</p>
 
         <form onsubmit="handleCheckToken(event)" class="flex flex-col sm:flex-row gap-3">
-          <input type="text" id="tokenSearchInput" required placeholder="Contoh: BK-7A99B" class="flex-1 rounded-xl border-slate-300 border px-4 py-2.5 text-sm font-mono uppercase focus:ring-2 focus:ring-emerald-500 outline-none" />
+          <input type="text" id="tokenSearchInput" required placeholder="Contoh: BK-7A99B" class="flex-1 rounded-xl border-slate-300 border px-4 py-2.5 text-sm font-mono uppercase focus:ring-2 focus:ring-emerald-500 outline-none bg-white" />
           <button type="submit" id="checkTokenBtn" class="bg-emerald-700 hover:bg-emerald-800 text-white font-semibold px-5 py-2.5 rounded-xl text-sm cursor-pointer flex items-center justify-center gap-2">
             <i class="fa-solid fa-magnifying-glass"></i> Cek Status
           </button>
@@ -192,35 +312,222 @@
         <div id="tokenDetailArea" class="mt-6 hidden"></div>
       </div>
 
-      <!-- TAB 3: 4 LAYANAN UTAMA BK -->
-      <div id="panel-layanan" class="student-panel hidden grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3"><i class="fa-solid fa-chalkboard-user"></i></div>
-          <h3 class="font-bold text-slate-800">1. Layanan Dasar</h3>
-          <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-            Bimbingan klasikal di kelas, bimbingan kelompok, anti-perundungan (*anti-bullying*), etika bermedia sosial, manajemen waktu, dan kebiasaan belajar efektif.
+      <!-- TAB 3: RUANG OPINI SISWA & GURU -->
+      <div id="panel-opini" class="student-panel hidden space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Form Kirim Opini -->
+          <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-6">
+            <span class="inline-block text-xs font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full mb-2">
+              Gagasan &amp; Aspirasi Positif
+            </span>
+            <h2 class="text-lg font-bold text-slate-800 mb-1">Ruang Opini Siswa &amp; Guru</h2>
+            <p class="text-xs text-slate-500 mb-4">
+              Sampaikan pendapat, ide kegiatan madrasah, budaya belajar, atau refleksi edukatif secara santun dan membangun.
+            </p>
+
+            <form id="opiniForm" onsubmit="handleOpiniSubmit(event)" class="space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Peran / Kategori <span class="text-red-500">*</span></label>
+                <select id="opiniPeran" onchange="handleOpiniRoleChange()" required class="w-full rounded-xl border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-emerald-500 outline-none">
+                  <option value="Siswa">Siswa (Kelas 7, 8, 9)</option>
+                  <option value="Guru / Tenaga Kependidikan">Guru / Tenaga Kependidikan</option>
+                </select>
+              </div>
+
+              <div id="opiniKelasWrap">
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Kelas (Jika Siswa)</label>
+                <select id="opiniKelas" class="w-full rounded-xl border-slate-300 border px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-emerald-500 outline-none">
+                  <option value="">-- Pilih Kelas --</option>
+                  <optgroup label="Kelas 7">
+                    <option value="7A">7A</option><option value="7B">7B</option><option value="7C">7C</option>
+                    <option value="7D">7D</option><option value="7E">7E</option><option value="7F">7F</option><option value="7G">7G</option>
+                  </optgroup>
+                  <optgroup label="Kelas 8">
+                    <option value="8A">8A</option><option value="8B">8B</option><option value="8C">8C</option>
+                    <option value="8D">8D</option><option value="8E">8E</option><option value="8F">8F</option><option value="8G">8G</option>
+                  </optgroup>
+                  <optgroup label="Kelas 9">
+                    <option value="9A">9A</option><option value="9B">9B</option><option value="9C">9C</option>
+                    <option value="9D">9D</option><option value="9E">9E</option><option value="9F">9F</option><option value="9G">9G</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Pengirim</label>
+                <input type="text" id="opiniNama" placeholder="Nama Anda (atau kosongkan bila anonim)" class="w-full rounded-xl border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none bg-white" />
+              </div>
+
+              <div id="opiniAnonimWrap" class="flex items-center gap-2">
+                <input type="checkbox" id="opiniAnonim" onchange="toggleOpiniAnonim()" class="rounded border-slate-300 text-emerald-600 focus:ring-emerald-500" />
+                <label for="opiniAnonim" class="text-xs text-slate-600">Tampilkan sebagai Siswa Anonim</label>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Judul Opini <span class="text-red-500">*</span></label>
+                <input type="text" id="opiniJudul" required placeholder="Contoh: Literasi Pagi Sebelum KBM" class="w-full rounded-xl border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none bg-white" />
+              </div>
+
+              <!-- Pilihan Tulis Langsung atau Copy-Paste File -->
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Cara Pengisian Opini</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <button
+                    type="button"
+                    id="modeTulisBtn"
+                    onclick="setOpiniInputMode('tulis')"
+                    class="py-2 px-3 rounded-xl text-xs font-semibold bg-emerald-700 text-white cursor-pointer"
+                  >
+                    <i class="fa-solid fa-pen mr-1"></i> Tulis Langsung
+                  </button>
+                  <button
+                    type="button"
+                    id="modePasteBtn"
+                    onclick="setOpiniInputMode('paste')"
+                    class="py-2 px-3 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 cursor-pointer"
+                  >
+                    <i class="fa-solid fa-paste mr-1"></i> Copy-Paste File
+                  </button>
+                </div>
+                <p id="opiniModeHint" class="text-[11px] text-slate-500 mt-1.5">
+                  Silakan ketik opini atau gagasan Anda langsung pada kolom di bawah ini.
+                </p>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <label class="block text-xs font-semibold text-slate-700">Isi Opini / Gagasan <span class="text-red-500">*</span></label>
+                  <button
+                    type="button"
+                    onclick="rapikanTeksOpini()"
+                    class="text-[11px] font-semibold text-emerald-700 hover:text-emerald-900 cursor-pointer"
+                  >
+                    <i class="fa-solid fa-wand-magic-sparkles mr-0.5"></i> Rapikan Spasi
+                  </button>
+                </div>
+                <textarea
+                  id="opiniIsi"
+                  rows="5"
+                  required
+                  oninput="updateOpiniCounter()"
+                  placeholder="Tuliskan opini atau tempelkan (paste) naskah dari file dokumen Anda di sini..."
+                  class="w-full rounded-xl border-slate-300 border px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none bg-white"
+                ></textarea>
+                <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                  <span>Mendukung teks dari Word, Docs, maupun catatan HP</span>
+                  <span id="opiniCounter">0 kata • 0 karakter</span>
+                </div>
+              </div>
+
+              <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-2.5 rounded-xl text-sm shadow transition flex items-center justify-center gap-2 cursor-pointer">
+                <i class="fa-solid fa-paper-plane"></i> Kirim Opini
+              </button>
+            </form>
+          </div>
+
+          <!-- Daftar Opini Tayang -->
+          <div class="lg:col-span-2 bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <div>
+                <h3 class="text-lg font-bold text-slate-800">Papan Opini Warga Madrasah</h3>
+                <p class="text-xs text-slate-500">Opini yang telah dimoderasi/ditayangkan oleh tim BK.</p>
+              </div>
+              <select id="filterOpiniRole" onchange="renderPublicOpini()" class="rounded-xl border-slate-300 border px-3 py-1.5 text-xs bg-white">
+                <option value="ALL">Semua Penulis</option>
+                <option value="Siswa">Opini Siswa</option>
+                <option value="Guru / Tenaga Kependidikan">Opini Guru</option>
+              </select>
+            </div>
+
+            <div id="publicOpiniList" class="space-y-4"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 4 LAYANAN UTAMA BK (LENGKAP) -->
+      <div id="panel-layanan" class="student-panel hidden space-y-6">
+        <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <span class="inline-block text-xs font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-full mb-2">
+            Struktur Program BK Madrasah
+          </span>
+          <h2 class="text-xl font-bold text-slate-800">4 Komponen Layanan Bimbingan &amp; Konseling</h2>
+          <p class="text-sm text-slate-600 mt-1">
+            Dirancang untuk mendampingi seluruh peserta didik kelas 7, 8, dan 9 pada ranah pribadi, sosial, belajar, dan perencanaan masa depan dengan penguatan nilai akhlakul karimah.
           </p>
         </div>
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center mb-3"><i class="fa-solid fa-comments"></i></div>
-          <h3 class="font-bold text-slate-800">2. Layanan Responsif</h3>
-          <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-            Konseling individual maupun kelompok, penanganan masalah mendesak, konferensi kasus, kunjungan rumah (*home visit*), serta rujukan bila diperlukan.
-          </p>
-        </div>
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center mb-3"><i class="fa-solid fa-compass"></i></div>
-          <h3 class="font-bold text-slate-800">3. Perencanaan Individual</h3>
-          <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-            Pemetaan minat, bakat, gaya belajar, serta bimbingan perencanaan studi lanjutan setelah lulus MTs (MAN, SMA, SMK, maupun Pondok Pesantren).
-          </p>
-        </div>
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center mb-3"><i class="fa-solid fa-gears"></i></div>
-          <h3 class="font-bold text-slate-800">4. Dukungan Sistem</h3>
-          <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-            Angket Kebutuhan Peserta Didik (AKPD), koordinasi wali kelas &amp; orang tua, serta pengelolaan administrasi dan program layanan BK madrasah.
-          </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- 1. Layanan Dasar -->
+          <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-800">1. Layanan Dasar (Preventif &amp; Pengembangan)</h3>
+                <p class="text-xs text-emerald-700 font-medium">Untuk seluruh siswa kelas 7, 8, dan 9</p>
+              </div>
+            </div>
+            <ul class="text-xs text-slate-600 space-y-1.5 list-disc pl-5 leading-relaxed">
+              <li><strong>Bimbingan Klasikal:</strong> Materi rutin di kelas mengenai manajemen waktu, strategi belajar efektif, etika bermedia sosial, dan pencegahan perundungan (<em>anti-bullying</em>).</li>
+              <li><strong>Bimbingan Kelompok:</strong> Diskusi terarah seputar penyesuaian diri, penguatan percaya diri, serta pengelolaan emosi remaja.</li>
+              <li><strong>Orientasi &amp; Informasi:</strong> Pengenalan lingkungan madrasah bagi siswa baru dan penyampaian informasi pendidikan/pembinaan.</li>
+            </ul>
+          </div>
+
+          <!-- 2. Layanan Responsif -->
+          <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-800">2. Layanan Responsif (Kuratif &amp; Krisis)</h3>
+                <p class="text-xs text-blue-700 font-medium">Penanganan cepat, empatik, dan rahasia</p>
+              </div>
+            </div>
+            <ul class="text-xs text-slate-600 space-y-1.5 list-disc pl-5 leading-relaxed">
+              <li><strong>Konseling Individual &amp; Kelompok:</strong> Sesi konsultasi rahasia (baik melalui ruang curhat maupun tatap muka) untuk masalah pribadi, belajar, keluarga, atau pertemanan.</li>
+              <li><strong>Konferensi Kasus (<em>Case Conference</em>):</strong> Koordinasi bersama wali kelas, guru mapel, dan pimpinan madrasah untuk pendampingan terpadu.</li>
+              <li><strong>Kunjungan Rumah (<em>Home Visit</em>) &amp; Rujukan:</strong> Silaturahmi ke rumah orang tua bila diperlukan serta alih tangan kasus ke tenaga ahli sesuai kewenangan.</li>
+            </ul>
+          </div>
+
+          <!-- 3. Perencanaan Individual -->
+          <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-compass"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-800">3. Perencanaan Individual (Masa Depan &amp; Karier)</h3>
+                <p class="text-xs text-amber-700 font-medium">Pemetaan potensi &amp; arah studi lanjutan</p>
+              </div>
+            </div>
+            <ul class="text-xs text-slate-600 space-y-1.5 list-disc pl-5 leading-relaxed">
+              <li><strong>Pemetaan Minat, Bakat &amp; Gaya Belajar:</strong> Membantu siswa mengenali kekuatan diri serta cara belajar yang paling sesuai (visual, auditori, kinestetik).</li>
+              <li><strong>Rencana Belajar Mandiri:</strong> Menyusun target akademik bertahap dan kebiasaan disiplin sejak kelas 7 hingga kelas 9.</li>
+              <li><strong>Bimbingan Lanjutan Studi:</strong> Pendampingan memilih jenjang lanjutan setelah lulus MTs (MAN, SMA, SMK, atau Pondok Pesantren).</li>
+            </ul>
+          </div>
+
+          <!-- 4. Dukungan Sistem -->
+          <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-gears"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-800">4. Dukungan Sistem &amp; Nuansa Madrasah</h3>
+                <p class="text-xs text-purple-700 font-medium">Asesmen, kolaborasi &amp; nilai Islami</p>
+              </div>
+            </div>
+            <ul class="text-xs text-slate-600 space-y-1.5 list-disc pl-5 leading-relaxed">
+              <li><strong>Asesmen Kebutuhan (AKPD) &amp; Evaluasi:</strong> Pendataan kebutuhan peserta didik serta pemantauan perkembangan layanan secara berkala.</li>
+              <li><strong>Kolaborasi Orang Tua &amp; Komunitas:</strong> Sinergi dengan wali kelas, orang tua/wali, serta pihak terkait demi kemaslahatan siswa.</li>
+              <li><strong>Pendekatan Pembinaan Islami:</strong> Memadukan konseling psikologis dengan keteladanan, muhasabah, dan penguatan adab/akhlak di madrasah.</li>
+            </ul>
+          </div>
         </div>
       </div>
 
@@ -228,14 +535,31 @@
 
     <!-- ==================== TAMPILAN GURU BK ==================== -->
     <section id="counselorView" class="hidden space-y-6">
-      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-5 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <span class="inline-block text-xs font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full mb-1">
+            Dashboard Administrator BK
+          </span>
+          <h2 class="text-xl font-bold text-slate-800">Rekap Curhatan, Balasan &amp; Moderasi Opini</h2>
+        </div>
+
+        <form onsubmit="handleChangePin(event)" class="flex flex-wrap items-center gap-2">
+          <input
+            type="password"
+            id="newPinInput"
+            placeholder="Ganti PIN baru..."
+            class="rounded-xl border-slate-300 border px-3 py-1.5 text-xs font-mono focus:ring-2 focus:ring-emerald-500 outline-none bg-white"
+          />
+          <button type="submit" class="bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold px-3 py-1.5 rounded-xl cursor-pointer">
+            <i class="fa-solid fa-key mr-1"></i> Simpan PIN
+          </button>
+        </form>
+      </div>
+
+      <!-- Bagian 1: Curhatan Siswa -->
+      <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-6">
         <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
-          <div>
-            <span class="inline-block text-xs font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full mb-1">
-              Dashboard Administrator BK
-            </span>
-            <h2 class="text-xl font-bold text-slate-800">Rekap Curhatan &amp; Balasan Konseling</h2>
-          </div>
+          <h3 class="text-lg font-bold text-slate-800">Daftar Curhatan Siswa</h3>
 
           <div class="flex flex-wrap items-center gap-2">
             <select id="filterKelasBK" onchange="renderBKList()" class="rounded-xl border-slate-300 border px-3 py-2 text-xs sm:text-sm bg-white">
@@ -254,7 +578,6 @@
           </div>
         </div>
 
-        <!-- Ringkasan Statistik -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
           <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
             <p class="text-xs text-slate-500">Total Curhatan Masuk</p>
@@ -270,27 +593,44 @@
           </div>
         </div>
 
-        <!-- Daftar Curhatan -->
         <div id="bkListContainer" class="space-y-4">
           <p class="text-sm text-slate-500 text-center py-6">Memuat data...</p>
         </div>
+      </div>
+
+      <!-- Bagian 2: Moderasi Ruang Opini Siswa & Guru -->
+      <div class="bg-white/90 backdrop-blur-[2px] rounded-2xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slate-800">Moderasi Opini Siswa &amp; Guru</h3>
+            <p class="text-xs text-slate-500">Atur status tayang opini pada Papan Opini publik atau hapus opini yang tidak sesuai.</p>
+          </div>
+        </div>
+        <div id="adminOpiniList" class="space-y-3"></div>
       </div>
     </section>
 
   </main>
 
-  <footer class="bg-slate-900 text-slate-400 text-xs py-4 text-center mt-8">
+  <footer class="relative z-10 bg-slate-900 text-slate-400 text-xs py-4 text-center mt-8">
     E-BK MTs Negeri 3 Kab. Gorontalo • Sistem Layanan Bimbingan &amp; Konseling Terpadu
   </footer>
 
   <script>
     const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwn22jmWZuAKjrcthHnRC4g_986F1uSkuesbYhgdw8SunGnr289pBRzghFFTXs4Zqm9/exec";
     const LOCAL_STORAGE_KEY = "ebk_mtsn3_gorontalo_cache_v1";
+    const OPINI_STORAGE_KEY = "ebk_mtsn3_gorontalo_opini_v1";
+    const BK_PIN_KEY = "ebk_mtsn3_gorontalo_bk_pin_v1";
+    const DEFAULT_PIN = "1976";
 
     let isCounselorMode = false;
+    let isBKAuthenticated = false;
     let bkItems = [];
 
-    // Jam WITA
+    function getSavedPin() {
+      return localStorage.getItem(BK_PIN_KEY) || DEFAULT_PIN;
+    }
+
     function updateClock() {
       const now = new Date();
       const wita = now.toLocaleTimeString("id-ID", { timeZone: "Asia/Makassar", hour12: false });
@@ -300,7 +640,6 @@
     setInterval(updateClock, 1000);
     updateClock();
 
-    // Banner status
     function showStatus(message, type = "info") {
       const banner = document.getElementById("statusBanner");
       const box = document.getElementById("statusBox");
@@ -321,38 +660,83 @@
       document.getElementById("statusBanner").classList.add("hidden");
     }
 
-    // Ganti peran Siswa / Guru BK
-    function toggleRole() {
-      isCounselorMode = !isCounselorMode;
-      const studentView = document.getElementById("studentView");
-      const counselorView = document.getElementById("counselorView");
-      const roleLabel = document.getElementById("roleLabel");
-
+    function handleRoleButtonClick() {
       if (isCounselorMode) {
-        studentView.classList.add("hidden");
-        counselorView.classList.remove("hidden");
-        roleLabel.textContent = "Mode Siswa";
-        loadBKData(false);
+        isCounselorMode = false;
+        document.getElementById("counselorView").classList.add("hidden");
+        document.getElementById("studentView").classList.remove("hidden");
+        document.getElementById("roleLabel").textContent = "Mode Guru BK";
+        renderPublicOpini();
+        return;
+      }
+
+      if (isBKAuthenticated) {
+        enterCounselorMode();
       } else {
-        counselorView.classList.add("hidden");
-        studentView.classList.remove("hidden");
-        roleLabel.textContent = "Mode Guru BK";
+        openPinModal();
       }
     }
 
-    // Tab Siswa
+    function openPinModal() {
+      document.getElementById("pinInput").value = "";
+      document.getElementById("pinModal").classList.remove("hidden");
+      setTimeout(() => document.getElementById("pinInput").focus(), 50);
+    }
+
+    function closePinModal() {
+      document.getElementById("pinModal").classList.add("hidden");
+    }
+
+    function verifyBKPin(e) {
+      e.preventDefault();
+      const entered = document.getElementById("pinInput").value.trim();
+      if (entered === getSavedPin()) {
+        isBKAuthenticated = true;
+        closePinModal();
+        enterCounselorMode();
+        showStatus("Berhasil masuk ke Dashboard Guru BK.", "success");
+      } else {
+        showStatus("PIN Guru BK salah. Silakan coba kembali.", "error");
+      }
+    }
+
+    function enterCounselorMode() {
+      isCounselorMode = true;
+      document.getElementById("studentView").classList.add("hidden");
+      document.getElementById("counselorView").classList.remove("hidden");
+      document.getElementById("roleLabel").textContent = "Kembali ke Siswa";
+      loadBKData(false);
+      renderAdminOpini();
+    }
+
+    function handleChangePin(e) {
+      e.preventDefault();
+      const newPin = document.getElementById("newPinInput").value.trim();
+      if (newPin.length < 4) {
+        showStatus("PIN baru minimal 4 karakter.", "error");
+        return;
+      }
+      localStorage.setItem(BK_PIN_KEY, newPin);
+      document.getElementById("newPinInput").value = "";
+      showStatus("PIN Mode Guru BK berhasil diperbarui.", "success");
+    }
+
     function switchStudentTab(tabName) {
       document.querySelectorAll(".student-panel").forEach(p => p.classList.add("hidden"));
       document.querySelectorAll(".student-tab").forEach(t => {
-        t.className = "student-tab bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer";
+        t.className = "student-tab bg-white/90 hover:bg-slate-100 text-slate-700 border border-slate-200 px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer";
       });
 
       document.getElementById(`panel-${tabName}`).classList.remove("hidden");
       const activeBtn = document.getElementById(`tab-${tabName}`);
       activeBtn.className = "student-tab bg-emerald-700 text-white px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 cursor-pointer";
+
+      if (tabName === "opini") {
+        renderPublicOpini();
+        updateOpiniCounter();
+      }
     }
 
-    // Toggle Anonim
     function toggleIdentityFields() {
       const isAnon = document.getElementById("anonimToggle").checked;
       const fields = document.getElementById("identityFields");
@@ -365,7 +749,6 @@
       }
     }
 
-    // Generate Token Unik
     function generateToken(kelas) {
       const cleanKelas = (kelas || "BK").toUpperCase().replace(/[^A-Z0-9]/g, "");
       const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
@@ -376,7 +759,6 @@
       return `BK-${cleanKelas}${randomPart}`;
     }
 
-    // Simpan cache lokal
     function saveLocalCache(item) {
       const existing = JSON.parse(localStorage.getItem(LOCAL_STORAGE_KEY) || "[]");
       const idx = existing.findIndex(x => String(x.token).toUpperCase() === String(item.token).toUpperCase());
@@ -389,7 +771,6 @@
       return JSON.parse(localStorage.getItem(LOCAL_STORAGE_KEY) || "[]");
     }
 
-    // Kirim curhatan siswa
     async function handleCurhatSubmit(e) {
       e.preventDefault();
       const btn = document.getElementById("submitCurhatBtn");
@@ -454,7 +835,6 @@
       });
     }
 
-    // Cek token siswa
     async function handleCheckToken(e) {
       e.preventDefault();
       const tokenInput = document.getElementById("tokenSearchInput").value.trim().toUpperCase();
@@ -518,7 +898,258 @@
       }
     }
 
-    // Muat data untuk Guru BK
+    // ==================== RUANG OPINI SISWA & GURU ====================
+    function getOpiniList() {
+      const raw = localStorage.getItem(OPINI_STORAGE_KEY);
+      if (raw) {
+        try {
+          return JSON.parse(raw);
+        } catch (_) {
+          return [];
+        }
+      }
+      const initial = [
+        {
+          id: "OPN-001",
+          waktu: "06/12/2026, 08:15 WITA",
+          peran: "Guru / Tenaga Kependidikan",
+          kelas: "",
+          pengirim: "Tim Guru MTsN 3 Kab. Gorontalo",
+          judul: "Menumbuhkan Budaya Menyapa & Beradab di Lingkungan Madrasah",
+          isi: "Mari kita biasakan salam, senyum, dan saling menghargai baik di ruang kelas, perpustakaan, maupun halaman madrasah agar suasana belajar terasa hangat dan menenangkan.",
+          tayang: true
+        },
+        {
+          id: "OPN-002",
+          waktu: "06/12/2026, 09:40 WITA",
+          peran: "Siswa",
+          kelas: "8A",
+          pengirim: "Siswa Anonim",
+          judul: "Pojok Baca & Diskusi Kelompok Saat Jam Istirahat",
+          isi: "Akan sangat menyenangkan jika sudut baca di kelas atau perpustakaan dilengkapi rekomendasi buku cerita inspiratif dan panduan belajar kelompok ringan.",
+          tayang: true
+        }
+      ];
+      localStorage.setItem(OPINI_STORAGE_KEY, JSON.stringify(initial));
+      return initial;
+    }
+
+    function saveOpiniList(list) {
+      localStorage.setItem(OPINI_STORAGE_KEY, JSON.stringify(list));
+    }
+
+    function handleOpiniRoleChange() {
+      const peran = document.getElementById("opiniPeran").value;
+      const kelasWrap = document.getElementById("opiniKelasWrap");
+      const anonimWrap = document.getElementById("opiniAnonimWrap");
+      const anonimCheck = document.getElementById("opiniAnonim");
+
+      if (peran === "Siswa") {
+        kelasWrap.classList.remove("hidden");
+        anonimWrap.classList.remove("hidden");
+      } else {
+        kelasWrap.classList.add("hidden");
+        document.getElementById("opiniKelas").value = "";
+        anonimCheck.checked = false;
+        anonimWrap.classList.add("hidden");
+        toggleOpiniAnonim();
+      }
+    }
+
+    function toggleOpiniAnonim() {
+      const isAnon = document.getElementById("opiniAnonim").checked;
+      const namaInput = document.getElementById("opiniNama");
+      if (isAnon) {
+        namaInput.value = "";
+        namaInput.disabled = true;
+        namaInput.placeholder = "Ditampilkan sebagai Siswa Anonim";
+        namaInput.classList.add("bg-slate-100");
+      } else {
+        namaInput.disabled = false;
+        namaInput.placeholder = "Nama Anda (atau kosongkan bila anonim)";
+        namaInput.classList.remove("bg-slate-100");
+      }
+    }
+
+    function setOpiniInputMode(mode) {
+      const tulisBtn = document.getElementById("modeTulisBtn");
+      const pasteBtn = document.getElementById("modePasteBtn");
+      const hint = document.getElementById("opiniModeHint");
+      const textarea = document.getElementById("opiniIsi");
+
+      if (mode === "paste") {
+        pasteBtn.className = "py-2 px-3 rounded-xl text-xs font-semibold bg-emerald-700 text-white cursor-pointer";
+        tulisBtn.className = "py-2 px-3 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 cursor-pointer";
+        hint.textContent = "Salin teks dari file Guru/Tenaga Kependidikan (Word/Docs/catatan), lalu tempelkan (Ctrl+V / Paste) di kolom bawah.";
+      } else {
+        tulisBtn.className = "py-2 px-3 rounded-xl text-xs font-semibold bg-emerald-700 text-white cursor-pointer";
+        pasteBtn.className = "py-2 px-3 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 cursor-pointer";
+        hint.textContent = "Silakan ketik opini atau gagasan Anda langsung pada kolom di bawah ini.";
+      }
+      textarea.focus();
+    }
+
+    function rapikanTeksOpini() {
+      const textarea = document.getElementById("opiniIsi");
+      if (!textarea) return;
+      const cleaned = textarea.value
+        .replace(/\r\n/g, "\n")
+        .replace(/[ \t]+/g, " ")
+        .replace(/\n{3,}/g, "\n\n")
+        .trim();
+      textarea.value = cleaned;
+      updateOpiniCounter();
+      showStatus("Spasi dan baris kosong pada teks opini sudah dirapikan.", "info");
+    }
+
+    function updateOpiniCounter() {
+      const textarea = document.getElementById("opiniIsi");
+      const counter = document.getElementById("opiniCounter");
+      if (!textarea || !counter) return;
+      const text = textarea.value.trim();
+      const words = text ? text.split(/\s+/).length : 0;
+      const chars = textarea.value.length;
+      counter.textContent = `${words} kata • ${chars} karakter`;
+    }
+
+    function handleOpiniSubmit(e) {
+      e.preventDefault();
+      const peran = document.getElementById("opiniPeran").value;
+      const kelas = peran === "Siswa" ? document.getElementById("opiniKelas").value : "";
+      const isAnon = peran === "Siswa" && document.getElementById("opiniAnonim").checked;
+      const namaInput = document.getElementById("opiniNama").value.trim();
+      const judul = document.getElementById("opiniJudul").value.trim();
+      const isi = document.getElementById("opiniIsi").value.trim();
+
+      if (!judul || !isi) return;
+
+      const pengirim = isAnon
+        ? "Siswa Anonim"
+        : (namaInput || (peran === "Siswa" ? "Siswa" : "Guru MTsN 3"));
+
+      const list = getOpiniList();
+      list.unshift({
+        id: "OPN-" + Date.now().toString().slice(-5),
+        waktu: new Date().toLocaleString("id-ID", { timeZone: "Asia/Makassar" }),
+        peran,
+        kelas,
+        pengirim,
+        judul,
+        isi,
+        tayang: true
+      });
+
+      saveOpiniList(list);
+      document.getElementById("opiniForm").reset();
+      handleOpiniRoleChange();
+      setOpiniInputMode("tulis");
+      updateOpiniCounter();
+      renderPublicOpini();
+      if (isCounselorMode) renderAdminOpini();
+      showStatus("Opini Anda berhasil dikirim dan tampil di Papan Opini.", "success");
+    }
+
+    function renderPublicOpini() {
+      const container = document.getElementById("publicOpiniList");
+      if (!container) return;
+      const filterRole = document.getElementById("filterOpiniRole")?.value || "ALL";
+
+      const items = getOpiniList().filter(o => {
+        if (!o.tayang) return false;
+        if (filterRole !== "ALL" && o.peran !== filterRole) return false;
+        return true;
+      });
+
+      if (items.length === 0) {
+        container.innerHTML = `<p class="text-sm text-slate-500 text-center py-8">Belum ada opini yang ditampilkan untuk filter ini.</p>`;
+        return;
+      }
+
+      container.innerHTML = items.map(o => {
+        const isGuru = o.peran !== "Siswa";
+        const badgeStyle = isGuru
+          ? "bg-amber-100 text-amber-900"
+          : "bg-emerald-100 text-emerald-900";
+        const labelPeran = isGuru
+          ? "Guru / Tenaga Kependidikan"
+          : (o.kelas ? `Siswa • Kelas ${escapeHtml(o.kelas)}` : "Siswa");
+
+        return `
+          <article class="border border-slate-200 rounded-2xl p-4 bg-slate-50/70 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full ${badgeStyle}">${labelPeran}</span>
+                <span class="text-xs font-semibold text-slate-700">${escapeHtml(o.pengirim)}</span>
+              </div>
+              <span class="text-xs text-slate-400">${escapeHtml(o.waktu)}</span>
+            </div>
+            <h4 class="font-bold text-slate-800 text-base">${escapeHtml(o.judul)}</h4>
+            <p class="text-sm text-slate-700 leading-relaxed whitespace-pre-line">${escapeHtml(o.isi)}</p>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderAdminOpini() {
+      const container = document.getElementById("adminOpiniList");
+      if (!container) return;
+      const list = getOpiniList();
+
+      if (list.length === 0) {
+        container.innerHTML = `<p class="text-sm text-slate-500 text-center py-6">Belum ada data opini.</p>`;
+        return;
+      }
+
+      container.innerHTML = list.map(o => {
+        const statusBadge = o.tayang
+          ? `<span class="text-xs font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full">Tayang</span>`
+          : `<span class="text-xs font-semibold bg-slate-200 text-slate-700 px-2.5 py-0.5 rounded-full">Disembunyikan</span>`;
+
+        return `
+          <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/70 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                ${statusBadge}
+                <span class="text-xs font-semibold text-slate-700">${escapeHtml(o.pengirim)}</span>
+                <span class="text-xs text-slate-400">(${escapeHtml(o.peran)}${o.kelas ? " • " + escapeHtml(o.kelas) : ""})</span>
+              </div>
+              <p class="font-bold text-sm text-slate-800">${escapeHtml(o.judul)}</p>
+              <p class="text-xs text-slate-600 whitespace-pre-line">${escapeHtml(o.isi)}</p>
+            </div>
+            <div class="flex sm:flex-col gap-2 shrink-0">
+              <button onclick="toggleOpiniTayang('${escapeJs(o.id)}')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 cursor-pointer">
+                ${o.tayang ? "Sembunyikan" : "Tayangkan"}
+              </button>
+              <button onclick="deleteOpini('${escapeJs(o.id)}')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-red-50 border border-red-200 hover:bg-red-100 text-red-700 cursor-pointer">
+                Hapus
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function toggleOpiniTayang(id) {
+      const list = getOpiniList();
+      const target = list.find(x => x.id === id);
+      if (target) {
+        target.tayang = !target.tayang;
+        saveOpiniList(list);
+        renderAdminOpini();
+        renderPublicOpini();
+        showStatus("Status tayang opini diperbarui.", "success");
+      }
+    }
+
+    function deleteOpini(id) {
+      const list = getOpiniList().filter(x => x.id !== id);
+      saveOpiniList(list);
+      renderAdminOpini();
+      renderPublicOpini();
+      showStatus("Opini telah dihapus.", "info");
+    }
+
+    // ==================== DASHBOARD GURU BK (CURHATAN) ====================
     async function loadBKData(showToast = false) {
       const btn = document.getElementById("refreshBKBtn");
       const container = document.getElementById("bkListContainer");
@@ -588,7 +1219,7 @@
         const inputId = `replyInput_${idx}_${String(item.token).replace(/[^a-zA-Z0-9]/g, "")}`;
 
         return `
-          <div class="border border-slate-200 rounded-2xl p-4 bg-slate-50/60 space-y-3">
+          <div class="border border-slate-200 rounded-2xl p-4 bg-slate-50/70 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-mono text-xs font-bold bg-slate-800 text-white px-2.5 py-1 rounded-md">${escapeHtml(item.token)}</span>
@@ -618,7 +1249,6 @@
       }).join("");
     }
 
-    // Simpan balasan BK ke Sheets
     async function handleSaveReply(token, textareaId, btnEl) {
       const textarea = document.getElementById(textareaId);
       const balasan = textarea ? textarea.value.trim() : "";
@@ -676,6 +1306,9 @@
     function escapeJs(str) {
       return String(str ?? "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
     }
+
+    renderPublicOpini();
+    updateOpiniCounter();
   </script>
 </body>
 </html>
